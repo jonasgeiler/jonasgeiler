@@ -5,13 +5,13 @@ README
 STATISTICS
 ----------
 
-     1.2M   npm downloads per year ↓
+     1.3M   npm downloads per year ↓
 
      1.3k   total stars earned ★
 
      4.5k   total commits authored ⏲
 
-     151    total contributions to open-source community projects 🕮
+     152    total contributions to open-source community projects 🕮
 
 
 TOP LANGUAGES
