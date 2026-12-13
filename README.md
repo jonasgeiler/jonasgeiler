@@ -17,15 +17,15 @@ STATISTICS
 TOP LANGUAGES
 -------------
 
-     38.06% JavaScript/TypeScript
+     31.00% JavaScript/TypeScript
 
-     21.22% Lua
+     23.12% PHP
 
-     15.48% HTML
+     17.28% Lua
 
-     13.67% Svelte
+     12.60% HTML
 
-     5.98%  C
+     11.13% Svelte
 
-     5.59%  Shell
+     4.87%  C
 ```
